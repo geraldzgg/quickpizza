@@ -24,6 +24,9 @@ export default function () {
     },
   });
   check(res, { "status is 200": (res) => res.status === 200 });
-  console.log(`${res.json().pizza.name} (${res.json().pizza.ingredients.length} ingredients)`);
+  const pizza = res.status === 200 ? res.json().pizza : undefined;
+  if (pizza) {
+    console.log(`${pizza.name} (${pizza.ingredients.length} ingredients)`);
+  }
   sleep(1);
 }

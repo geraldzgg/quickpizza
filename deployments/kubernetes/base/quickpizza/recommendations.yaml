@@ -35,6 +35,8 @@ spec:
           env:
             - name: QUICKPIZZA_ENABLE_RECOMMENDATIONS_SERVICE
               value: "1"
+            - name: QUICKPIZZA_FAIL_RATE_RECOMMENDATIONS_API_PIZZA_POST
+              value: "0"
             - name: QUICKPIZZA_OTEL_SERVICE_INSTANCE_ID
               valueFrom:
                 fieldRef:
